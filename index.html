@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>forks, wa | a former fan's blog</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Top bar (like the Tumblr dashboard bar) -->
+  <nav class="topbar">
+    <a class="topbar-logo" href="#top">forks, wa</a>
+    <div class="topbar-links">
+      <a href="#posts">posts</a>
+      <a href="#about">about</a>
+      <a href="#sources">sources</a>
+    </div>
+  </nav>
+
+  <!-- Banner -->
+  <header class="banner" id="top">
+    <div class="banner-text">
+      <h1>i loved these books.<br>now, i feel conflicted.</h1>
+      <p>a former fan's notes on Twilight and Indigenous representation</p>
+    </div>
+  </header>
+
+  <div class="layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="about">
+      <img class="avatar" src="images/avatar.jpeg" alt="Blog avatar">
+      <h2>@bigbad?wolf</h2>
+      <p class="bio">
+        i read all four books in 2008 and had a locker covered in quotes--
+        now i'm rereading them with better questions.
+        <!-- EDIT: i'm still workshopping -->
+      </p>
+
+      <div class="player" id="player">
+        <p class="player-title">now playing</p>
+        <p class="player-song" id="songName">Breathe in, Breathe out - Xdinary Heroes</p>
+        <div class="player-controls">
+          <button id="playBtn" aria-label="Play or pause music">▶ play</button>
+          <input id="volume" type="range" min="0" max="1" step="0.05" value="0.5" aria-label="Volume">
+        </div>
+        <audio id="audio" loop preload="none">
+          <source src="music/breathe-in.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+
+      <ul class="side-links">
+        <li><a href="#posts">read the posts</a></li>
+        <li><a href="#sources">sources &amp; further reading</a></li>
+        <li><a href="#ask">ask me something</a></li>
+      </ul>
+
+      <p class="tag-cloud-title">tags</p>
+      <p class="tag-cloud">
+        <a href="#posts">#twilight</a> <a href="#posts">#quileute</a>
+        <a href="#posts">#native representation</a> <a href="#posts">#rereading</a>
+        <a href="#posts">#media criticism</a>
+      </p>
+    </aside>
+
+    <!-- Posts -->
+    <main class="posts" id="posts">
+
+      <!-- Text post -->
+      <article class="post">
+        <div class="post-head">
+          <img class="mini-avatar" src="images/avatar.jpeg" alt="">
+          <span class="post-user">@bigbad?wolf</span>
+        </div>
+        <h3 class="post-title">why i'm rereading twilight (and why it hurts a little)</h3>
+        <div class="post-body">
+          <p>
+            Intro here. This is where I'll explain what the books meant to me like I'm a fan, and what made me
+            re examine them. This is the "fan voice" part, so it'll be super earnest!
+          </p>
+          <p>
+            First main point about how the Quileute are portrayed. Short paragraphs,
+            Tumblr style.
+          </p>
+        </div>
+        <div class="post-tags"><a href="#">#twilight</a> <a href="#">#quileute</a> <a href="#">#rereading</a></div>
+        <div class="post-foot">
+          <span class="notes"><span class="count" data-base="4812">4,812</span> notes</span>
+          <div class="actions">
+            <button class="act" data-action="reblog" aria-label="Reblog">⟲</button>
+            <button class="act like" data-action="like" aria-label="Like">♡</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Quote post -->
+      <article class="post quote-post">
+        <div class="post-head">
+          <img class="mini-avatar" src="images/avatar.jpeg" alt="">
+          <span class="post-user">@bigbad?wolf</span>
+        </div>
+        <blockquote>
+          Short quote from the book, an interview, or a Quileute source here.
+          <cite>source, page or link</cite>
+        </blockquote>
+        <div class="post-body">
+          <p>Commentary on the quote here.</p>
+        </div>
+        <div class="post-tags"><a href="#">#quotes</a> <a href="#">#native representation</a></div>
+        <div class="post-foot">
+          <span class="notes"><span class="count" data-base="2031">2,031</span> notes</span>
+          <div class="actions">
+            <button class="act" data-action="reblog" aria-label="Reblog">⟲</button>
+            <button class="act like" data-action="like" aria-label="Like">♡</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Reblog chain -->
+      <article class="post">
+        <div class="post-head">
+          <img class="mini-avatar" src="images/avatar.jpeg" alt="">
+          <span class="post-user">@bigbad?wolf</span>
+          <span class="reblog-tag">reblogged</span>
+        </div>
+        <div class="reblog-chain">
+          <p><strong>old-fan-blog:</strong> add an old-fan-style comment here ("omg team jacob forever").</p>
+          <p><strong>@bigbad?wolf:</strong> my response now.</p>
+        </div>
+        <div class="post-tags"><a href="#">#then vs now</a> <a href="#">#media criticism</a></div>
+        <div class="post-foot">
+          <span class="notes"><span class="count" data-base="967">967</span> notes</span>
+          <div class="actions">
+            <button class="act" data-action="reblog" aria-label="Reblog">⟲</button>
+            <button class="act like" data-action="like" aria-label="Like">♡</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Sources -->
+      <article class="post" id="sources">
+        <div class="post-head">
+          <img class="mini-avatar" src="images/avatar.jpeg" alt="">
+          <span class="post-user">@bigbad?wolf</span>
+        </div>
+        <h3 class="post-title">sources &amp; further reading</h3>
+        <ul class="source-list">
+          <li>Add a source or link here</li>
+          <li>Add a source or link here</li>
+          <li>Add a source or link here</li>
+        </ul>
+        <div class="post-foot">
+          <span class="notes"><span class="count" data-base="1203">1,203</span> notes</span>
+          <div class="actions">
+            <button class="act" data-action="reblog" aria-label="Reblog">⟲</button>
+            <button class="act like" data-action="like" aria-label="Like">♡</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Ask box -->
+      <section class="ask" id="ask">
+        <h3>ask me something</h3>
+        <textarea id="askText" rows="3" placeholder="type your question..."></textarea>
+        <button id="askBtn">send</button>
+        <p class="ask-msg" id="askMsg" role="status"></p>
+      </section>
+
+    </main>
+  </div>
+
+  <footer>
+    <p>ava fitzgerald 2026 · theme inspired by the 2009 Tumblr era</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
