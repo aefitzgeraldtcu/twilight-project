@@ -116,10 +116,43 @@ a { color: var(--apple); }
 
 /* Posts */
 .posts { display: flex; flex-direction: column; gap: 1.4rem; min-width: 0; }
+
 .post {
   background: var(--paper); border-radius: 4px; padding: 1.3rem 1.5rem 0.8rem;
   box-shadow: 0 2px 0 rgba(0,0,0,.25);
+  scroll-margin-top: 4.5rem;
 }
+
+.post-image {
+  margin: 0 -1.5rem 1rem;
+}
+.post-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 3px;
+}
+.post-image figcaption {
+  margin-top: 0.4rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+  font-style: italic;
+}
+
+.pinned {
+  border: 1px solid var(--apple);
+  border-top-width: 4px;
+  margin-bottom: 1.2rem;
+  box-shadow: 0 0 0 1px var(--forest), 0 0 0 3px var(--moss);
+}
+
+.pin-label {
+  margin-left: auto;
+  font-size: 0.8rem;
+  color: var(--apple);
+  font-style: italic;
+}
+
 .post-head { display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.8rem; }
 
 .mini-avatar {
@@ -129,12 +162,15 @@ a { color: var(--apple); }
 }
 
 .post-user { font-weight: 700; font-size: 0.9rem; }
+
 .reblog-tag { margin-left: auto; font-size: 0.8rem; color: var(--muted); font-style: italic; }
+
 .post-title {
   margin: 0 0 0.6rem;
   font-family: "Cormorant Garamond", Georgia, serif;
   font-size: 1.9rem; line-height: 1.15;
 }
+
 .post-body p { margin: 0 0 0.9rem; max-width: 70ch; }
 
 .quote-post blockquote {
@@ -149,6 +185,11 @@ a { color: var(--apple); }
 .reblog-chain p { margin: 0 0 0.8rem; }
 
 .source-list { padding-left: 1.2rem; }
+
+.hanging-indent {
+  padding-left: 36px;
+  text-indent: -36px;
+}
 
 .post-tags { margin: 0.4rem 0 0.8rem; }
 .post-tags a { color: var(--muted); font-size: 0.88rem; text-decoration: none; margin-right: 0.5rem; }
